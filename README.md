@@ -1,4 +1,4 @@
-# For Deep, with love
+# For Naksh, with love
 
 ## Open it immediately
 Extract this ZIP, then double-click **index.html**. No installation or terminal needed.
